@@ -1,293 +1,219 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#fff0f5">
-    <title>Happy Birthday, Refuu! ♡</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Sacramento&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>From Saif 💌 Happy Birthday Refuu</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💝</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffe3ec;--dot:#ffc1d6;--ink:#4a1d3f;--pink:#ff4f8b;--lav:#cdb8ff;--butter:#fff0a6;--card:#fff;--line:#4a1d3f;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b1230;--dot:#3d1a45;--ink:#ffe3ee;--pink:#ff7aa8;--card:#431c4a;--line:#ff9fc2;--on:#2b1230;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2b1230;--dot:#3d1a45;--ink:#ffe3ee;--pink:#ff7aa8;--card:#431c4a;--line:#ff9fc2;--on:#2b1230;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;overflow-x:hidden;font-family:'Fredoka','Trebuchet MS',system-ui,sans-serif;font-size:1.1rem;color:var(--ink);background:var(--bg);background-image:radial-gradient(var(--dot) 2px,transparent 2.5px);background-size:28px 28px}
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-3rem;animation:rise linear forwards}
+@keyframes rise{to{transform:translate(var(--x),-115vh) rotate(var(--r))}}
+section{position:relative;z-index:1;max-width:60rem;margin:0 auto;padding:4.5rem 1.25rem;text-align:center}
+h1,h2{margin:0;line-height:1.05}
+h2{font-size:clamp(1.9rem,6vw,2.7rem);margin-bottom:.4rem}
+p{margin:.5rem auto;max-width:34rem;line-height:1.5}
+.btn{font:inherit;font-weight:600;font-size:1.3rem;color:var(--on);background:var(--pink);border:3px solid var(--line);border-radius:999px;padding:.8rem 1.7rem;box-shadow:0 5px 0 var(--line);cursor:pointer}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--line)}
+:is(.btn,.pol,.big,#mus,#lb):focus-visible{outline:3px solid var(--lav);outline-offset:4px}
+#gate{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem}
+#gate h1{font-size:clamp(2.4rem,10vw,4.5rem);color:var(--pink);text-shadow:3px 3px 0 var(--line)}
+#gate .btn{margin-top:1rem;animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+.hero{min-height:92svh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero h1{font-size:clamp(3rem,13vw,7rem);color:var(--pink);text-shadow:4px 4px 0 var(--line)}
+.ln{display:block}
+.pop{display:inline-block;animation:pop .7s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes pop{from{transform:translateY(50px) scale(.3) rotate(-14deg);opacity:0}}
+.sub{font-size:1.4rem;font-weight:500}
+.big{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-size:6.5rem;line-height:1;padding:.2rem}
+.big small{display:block;font-size:1.1rem;font-weight:500;margin-top:.4rem}
+.big:hover{transform:scale(1.08) rotate(-4deg)}
+#gift{animation:wig 1.6s ease-in-out infinite}
+@keyframes wig{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-8deg)}80%{transform:rotate(8deg)}90%{transform:rotate(-5deg)}}
+#wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s ease}
+#wrap.open{grid-template-rows:1fr}
+#wrap>div{min-height:0;overflow:hidden}
+.paper{margin:1.5rem auto .5rem;max-width:36rem;padding:1.5rem 1.4rem 1rem;text-align:left;background:var(--card);background-image:repeating-linear-gradient(transparent 0 2.1rem,var(--dot) 2.1rem 2.2rem);border:3px solid var(--line);border-radius:1.2rem;box-shadow:6px 6px 0 var(--line);transform:rotate(-1deg)}
+.paper p{max-width:none;margin:0 0 2.2rem;font-family:'Caveat','Segoe Print',cursive;font-size:1.65rem;line-height:2.2rem}
+.paper .sign{text-align:right;margin-bottom:.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2.2rem;margin-top:2rem}
+.pol{margin:0;padding:.7rem .7rem 1rem;background:var(--card);border:3px solid var(--line);border-radius:.8rem;box-shadow:5px 5px 0 var(--line);transform:rotate(var(--t,0deg));transition:transform .25s;cursor:zoom-in}
+.pol:nth-child(1){--t:-2deg}.pol:nth-child(2){--t:1.5deg}.pol:nth-child(3){--t:1deg}.pol:nth-child(4){--t:-1.5deg}
+.pol:hover{transform:rotate(0) scale(1.03)}
+.pol img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.4rem}
+.pol figcaption{margin-top:.7rem;font-family:'Caveat','Segoe Print',cursive;font-size:1.5rem;line-height:1.2}
+.reveal{max-width:34rem;margin:1rem auto;padding:1.8rem 1.4rem;background:var(--butter);color:#4a1d3f;border:3px solid var(--line);border-radius:1.4rem;box-shadow:6px 6px 0 var(--line);animation:pop .8s cubic-bezier(.3,1.6,.5,1) both}
+.reveal h2{color:#e0236b}
+#mus{position:fixed;z-index:5;right:.8rem;top:calc(env(safe-area-inset-top,0px) + .8rem);font-size:1.5rem;width:3rem;height:3rem;border-radius:50%;border:3px solid var(--line);background:var(--card);cursor:pointer}
+#lb{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:1rem;background:rgba(40,10,40,.88);color:#fff;text-align:center;cursor:zoom-out}
+#lb img{max-width:94vw;max-height:70vh;border-radius:.8rem;border:3px solid #fff}
+#lb p{font-family:'Caveat','Segoe Print',cursive;font-size:1.7rem}
+footer{position:relative;z-index:1;padding:2rem 1rem 3rem;text-align:center;font-weight:500}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#hearts{display:none}html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-
-    <div class="floating-hearts"></div>
-
-    <!-- Navigation -->
-    <nav class="nav">
-        <a class="brand" href="#home">for refuu <span>♡</span></a>
-
-        <div>
-            <a href="#memories">our memories</a>
-            <a href="#letter">a letter</a>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero section" id="home">
-
-        <div class="sparkle sparkle-one">✦</div>
-        <div class="sparkle sparkle-two">✧</div>
-
-        <p class="eyebrow">
-            A tiny corner of the internet, made just for you
-        </p>
-
-        <h1>
-            Happy Birthday,<br>
-            <span>Refuu</span> 🥹🫶🏻✨
-        </h1>
-
-        <p class="hero-copy">
-            Today deserves extra smiles, extra cake,
-            and a little reminder of how special you are to me.
-        </p>
-
-        <a class="primary-btn" href="#surprise">
-            Open your surprise <span>♡</span>
-        </a>
-
-        <div class="hero-note">
-            made with a whole lot of love · from Saifieeee
-        </div>
-
-        <div class="scroll-cue">
-            SCROLL A LITTLE
-            <span>↓</span>
-        </div>
-
-    </section>
-
-    <!-- Photo Gallery -->
-    <section class="section memories" id="memories">
-
-        <div class="section-heading">
-
-            <p class="eyebrow">
-                little moments, big feelings
-            </p>
-
-            <h2>
-                Our tiny gallery <span>♡</span>
-            </h2>
-
-            <p>
-                Four pictures. A hundred memories.
-                And still more to make.
-            </p>
-
-        </div>
-
-        <div class="gallery">
-
-            <!-- Photo 1 -->
-            <figure class="photo-card tilt-left">
-
-                <img
-                    src="photo1-together.jpg.jpeg"
-                    alt="A photo of us together"
-                >
-
-                <figcaption>
-                    you and me just look too beautiful together 😭🫶🏻✨
-                </figcaption>
-
-                <span class="photo-number">01 / US</span>
-
-            </figure>
-
-            <!-- Photo 2 -->
-            <figure class="photo-card tilt-right">
-
-                <img
-                    src="photo2-ignoring.jpg.jpeg"
-                    alt="A selfie together"
-                >
-
-                <figcaption>
-                    you were ignoring me at first 👀😂
-                </figcaption>
-
-                <span class="photo-number">02 / THE BEGINNING</span>
-
-            </figure>
-
-            <!-- Photo 3 -->
-            <figure class="photo-card tilt-right">
-
-                <img
-                    src="photo4-holding-face.jpg.jpeg"
-                    alt="A sweet moment together"
-                >
-
-                <figcaption>
-                    when you hold my face i just feel so good
-                    that i forget everything 😭😭🫶🏻🫶🏻✨❤️
-                </figcaption>
-
-                <span class="photo-number">03 / MY FAVOURITE FEELING</span>
-
-            </figure>
-
-            <!-- Photo 4 -->
-            <figure class="photo-card tilt-left">
-
-                <img
-                    src="photo3-glasses.jpg.jpeg"
-                    alt="Trying my glasses"
-                >
-
-                <figcaption>
-                    trying my glasses? Huhhh? 😆🤭🤭
-                </figcaption>
-
-                <span class="photo-number">04 / CAUGHT YOU</span>
-
-            </figure>
-
-        </div>
-
-    </section>
-
-    <!-- Love Letter -->
-    <section class="section letter-section" id="letter">
-
-        <div class="letter-wrap">
-
-            <div class="letter-top">
-                <span>✿</span>
-                <span>a letter for my refuu</span>
-                <span>✿</span>
-            </div>
-
-            <article class="letter">
-
-                <p class="letter-dear">
-                    My dearest Refuu,
-                </p>
-
-                <p>
-                    refuu you know na how much i love you from the
-                    day one i met you and till now i just wanna be
-                    with you and for the rest of my life i just wanna
-                    be with you no matter what happens. i only need
-                    you, i dont want anyone except you 😭 and i won't
-                    even lift my eyes up for any girl. ik even you
-                    love me a lot and i just wanna make this birthday
-                    special for you but its sunday and you have your
-                    practicals tomorrow soo i couldn't sooo we
-                    decided that we will gooo on Tuesday or Wednesday
-                    yaaahhhhh..... 🤭🤭
-                </p>
-
-                <p>
-                    I really wanna spend some quality time with you
-                    and i dont want that college refah, i want my girl
-                    refah 👀✨😭 on that day and i just pray in sha
-                    Allah everything just go well till our marriage
-                    and our families agree for our marriage ameen
-                    ✨😭.
-                </p>
-
-                <p class="letter-signoff">
-                    From your loved one ✨❤️
-                    <br>
-                    <span>Saifieeee 👀🤭</span>
-                </p>
-
-            </article>
-
-            <div class="letter-bottom">
-                sealed with love <span>♥</span>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Surprise Section -->
-    <section class="section surprise-section" id="surprise">
-
-        <p class="eyebrow">one last thing...</p>
-
-        <h2>
-            Ready for your little surprise?
-        </h2>
-
-        <p class="surprise-sub">
-            I made something just for you.
-            Tap the button, birthday girl.
-        </p>
-
-        <button class="surprise-btn" id="surpriseBtn">
-            Tap for a surprise 🎁
-        </button>
-
-        <div class="surprise-message" id="surpriseMessage">
-
-            <div class="big-heart">♡</div>
-
-            <h3>
-                One wish, a thousand tomorrows.
-            </h3>
-
-            <p>
-                May Allah keep you smiling, make every step of
-                your journey easier, and let us create countless
-                beautiful memories together. Ameen. ✨
-            </p>
-
-            <p class="surprise-final">
-                Happy Birthday, my Refuu! 🥹🫶🏻❤️
-            </p>
-
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-
-        <p>made for refuu, with love ♡</p>
-
-        <span>
-             your Saifieeee · always cheering for you
-        </span>
-
-    </footer>
-
-    <!-- Music Player -->
-    <div class="music-player">
-
-        <button id="musicToggle" aria-label="Play or pause music">
-            ▶
-        </button>
-
-        <div class="music-copy">
-
-            <strong>our little soundtrack</strong>
-
-            <span id="musicStatus">
-                Add your Jhol audio file to play
-            </span>
-
-        </div>
-
-        <span class="music-note">♫</span>
-
-        <audio id="bgMusic" loop preload="none">
-            <source src="Jhol.mp3" type="audio/mpeg">
-        </audio>
-
+<div id="hearts" aria-hidden="true"></div>
+<audio id="aud" src="music/jhol.mp3" loop preload="auto"></audio>
+
+<section id="gate">
+  <h1>hey refuu🥹🫶🏻✨</h1>
+  <p>i made something just for you, turn your volume up 🎧</p>
+  <button class="btn" id="open">open your gift 🎁</button>
+</section>
+
+<main id="main" hidden>
+  <button id="mus" aria-label="Toggle music" title="Music on/off">🎵</button>
+
+  <section class="hero">
+    <h1 id="t"><span class="ln">Happy Birthday,</span><span class="ln">refuu!</span></h1>
+    <p class="sub">from saif, with all my heart ❤️</p>
+    <p>scroll down, i left you a few things 👇🏻</p>
+  </section>
+
+  <section id="letter">
+    <h2>a letter for you 💌</h2>
+    <button class="big" id="env" aria-expanded="false" aria-controls="wrap">💌<small>tap to open</small></button>
+    <div id="wrap"><div>
+      <article class="paper">
+        <p>refuu you know na how much i love you from the day one i met you and till now i just wanna be with you and for rest of my life i just wanna be with you no matter what happens i only need you i dont want any one except you 😭 and i won’t even lift my eyes up for any girl ik even you love me alot and i just wanna make this birthday special for you but its sunday and you have your practicals tomorrow soo i couldn’t sooo we decided that we will gooo on Tuesday or Wednesday yaaahhhhh..... 🤭🤭</p>
+        <p>I really wanna spend some quality time with you and i dont want that college refah i want my girl refah 👀✨😭 on that day and i just pray in sha allah everything just go well till our marriage and our families agrees for our marriage ameen ✨😭.</p>
+        <p class="sign">From your loved one✨❤️<br>Saifieeee👀🤭</p>
+      </article>
+    </div></div>
+  </section>
+
+  <section id="gallery">
+    <h2>our little memories 📸</h2>
+    <p>tap any photo to make it big</p>
+    <div class="grid">
+      <figure class="pol"><img src="images/together.jpg" alt="Refuu and Saif together" loading="lazy"><figcaption>you and me just look too beautiful together 😭🫶🏻✨</figcaption></figure>
+      <figure class="pol"><img src="images/ignoring.jpg" alt="Refuu looking away from Saif" loading="lazy"><figcaption>you were ignoring me at first 👀😂</figcaption></figure>
+      <figure class="pol"><img src="images/holding-face.jpg" alt="Refuu holding Saif’s face" loading="lazy"><figcaption>when you hold my face i just feel so good that i forget everything 😭😭🫶🏻🫶🏻✨❤️</figcaption></figure>
+      <figure class="pol"><img src="images/glasses.jpg" alt="Refuu trying on glasses" loading="lazy"><figcaption>trying my glasses? Huhhh? 😆🤭🤭</figcaption></figure>
     </div>
+  </section>
 
-    <script src="script.js"></script>
+  <section id="surprise">
+    <h2>one last thing… 🤫</h2>
+    <button class="big" id="gift">🎁<small>tap for your surprise</small></button>
+    <div class="reveal" id="reveal" hidden>
+      <h2>SURPRISE! 🎉</h2>
+      <p>your birthday gift is a whole day with me 🥹 Tuesday or Wednesday, just us.</p>
+      <p>no college refah, only my girl refah 👀✨</p>
+      <p><strong>Happy Birthday, my refuu 🫶🏻❤️</strong></p>
+    </div>
+  </section>
 
+  <footer>made with love by saif ❤️</footer>
+</main>
+
+<div id="lb" role="dialog" aria-label="Photo" tabindex="-1" hidden><img alt=""><p></p></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const aud = $('#aud'), mus = $('#mus'), lb = $('#lb');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const COL = ['#ff4f8b','#cdb8ff','#fff0a6','#7fd6ff','#ffb347','#8be3a8'];
+
+// floating hearts
+function heart(){
+  if (reduce || document.hidden) return;
+  const h = document.createElement('span');
+  h.className = 'heart';
+  h.textContent = ['💗','💖','💕','🩷','✨'][Math.random()*5|0];
+  h.style.left = Math.random()*100 + 'vw';
+  h.style.fontSize = (1 + Math.random()*1.6) + 'rem';
+  h.style.opacity = .5 + Math.random()*.4;
+  h.style.setProperty('--x', (Math.random()*80-40) + 'px');
+  h.style.setProperty('--r', (Math.random()*60-30) + 'deg');
+  h.style.animationDuration = (7 + Math.random()*7) + 's';
+  $('#hearts').append(h);
+  setTimeout(() => h.remove(), 15000);
+}
+heart(); setInterval(heart, 450);
+
+// confetti
+function confetti(x, y, n = 80){
+  if (reduce) return;
+  for (let i = 0; i < n; i++){
+    const p = document.createElement('i');
+    const s = 6 + Math.random()*8;
+    p.style.cssText = `position:fixed;z-index:10;left:${x}px;top:${y}px;width:${s}px;height:${s*.6}px;background:${COL[i % COL.length]};border-radius:2px;pointer-events:none`;
+    document.body.append(p);
+    const dx = Math.random()*600 - 300, up = 150 + Math.random()*300, r = Math.random()*900 - 450;
+    p.animate([
+      {transform:'translate(0,0) rotate(0)', opacity:1},
+      {transform:`translate(${dx*.6}px,${-up}px) rotate(${r*.5}deg)`, opacity:1, offset:.4},
+      {transform:`translate(${dx}px,${innerHeight*.6}px) rotate(${r}deg)`, opacity:0}
+    ], {duration:1600 + Math.random()*1400, easing:'cubic-bezier(.3,.6,.5,1)'}).onfinish = () => p.remove();
+  }
+}
+
+// music
+function setMus(on){ mus.textContent = on ? '🎵' : '🔇'; mus.dataset.on = on ? '1' : ''; }
+mus.onclick = () => { if (aud.paused) aud.play().then(() => setMus(true)); else { aud.pause(); setMus(false); } };
+
+// hero title letters pop in
+document.querySelectorAll('.ln').forEach((ln, row) => {
+  const txt = ln.textContent; ln.textContent = '';
+  [...txt].forEach((c, i) => {
+    if (c === ' ') return ln.append(' ');
+    const s = document.createElement('span');
+    s.className = 'pop'; s.textContent = c;
+    s.style.setProperty('--i', i + row*14);
+    ln.append(s);
+  });
+});
+
+// open the gift (starts music: browsers need a tap first)
+$('#open').onclick = () => {
+  $('#gate').hidden = true; $('#main').hidden = false; scrollTo(0, 0);
+  aud.volume = .85;
+  aud.play().then(() => setMus(true)).catch(() => setMus(false));
+  confetti(innerWidth/2, innerHeight/3, 100);
+};
+
+// love letter
+const env = $('#env');
+env.onclick = () => {
+  const open = $('#wrap').classList.toggle('open');
+  env.setAttribute('aria-expanded', open);
+  env.querySelector('small').textContent = open ? 'tap to close' : 'tap to open';
+  if (open){ const r = env.getBoundingClientRect(); confetti(r.left + r.width/2, r.top, 40); }
+};
+
+// gallery lightbox
+document.querySelectorAll('.pol').forEach(f => {
+  f.tabIndex = 0; f.setAttribute('role', 'button');
+  const go = () => { lb.querySelector('img').src = f.querySelector('img').src; lb.querySelector('p').textContent = f.querySelector('figcaption').textContent; lb.hidden = false; lb.focus(); };
+  f.onclick = go;
+  f.onkeydown = e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); go(); } };
+});
+lb.onclick = () => lb.hidden = true;
+addEventListener('keydown', e => { if (e.key === 'Escape') lb.hidden = true; });
+
+// surprise reveal
+$('#gift').onclick = e => {
+  const r = e.currentTarget.getBoundingClientRect();
+  e.currentTarget.hidden = true; $('#reveal').hidden = false;
+  confetti(r.left + r.width/2, r.top + r.height/2, 140);
+  setTimeout(() => confetti(innerWidth*.2, innerHeight*.6, 70), 350);
+  setTimeout(() => confetti(innerWidth*.8, innerHeight*.6, 70), 650);
+  $('#reveal').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'});
+};
+</script>
 </body>
 </html>
